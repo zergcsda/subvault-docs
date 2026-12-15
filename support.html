@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — SubVault</title>
+  <style>
+    :root { --bg: #0a0f14; --surface: #121a23; --border: #202d3b; --text: #f1f5f9; --muted: #94a3b8; --accent: #10b981; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7fafc; --surface: #ffffff; --border: #e2e8f0; --text: #0f172a; --muted: #475569; --accent: #059669; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 36px; flex-wrap: wrap; gap: 12px; }
+    .brand { font-size: 1.15rem; font-weight: 700; text-decoration: none; color: var(--text); }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 18px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.94rem; }
+    nav a:hover { color: var(--text); }
+    h1 { font-size: 2rem; margin-bottom: 10px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); margin-bottom: 28px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; margin-bottom: 16px; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">Sub<span>Vault</span></a>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <h1>Support</h1>
+    <p class="lead">Need help with SubVault or want to suggest a service for the cancel directory? Contact us at <a href="mailto:support@keepsub.com">support@keepsub.com</a>.</p>
+
+    <div class="card">
+      <h2>How do I import my bank statement or billing screenshots?</h2>
+      <p>Open the Import tab in SubVault. Choose a CSV/PDF file exported from your bank or card issuer, or select billing email/SMS screenshots from your Photos library. Everything is analyzed locally on your device.</p>
+    </div>
+
+    <div class="card">
+      <h2>Why didn't I receive a renewal reminder?</h2>
+      <p>Check iOS Settings → Notifications → SubVault to ensure notifications are enabled. SubVault schedules local reminders 7 days, 3 days, and 1 day before each renewal date.</p>
+    </div>
+
+    <div class="card">
+      <h2>How do I restore my Pro purchase or manage my subscription?</h2>
+      <p>Go to SubVault → Settings → Restore Purchases to restore your Lifetime or Annual Pro access. To manage or cancel an annual subscription, open iOS Settings → Apple Account → Subscriptions.</p>
+    </div>
+
+    <div class="card">
+      <h2>How do I back up my subscriptions?</h2>
+      <p>Pro users can export all tracked subscriptions to a standard CSV file at any time from Settings.</p>
+    </div>
+
+    <footer>© 2026 SubVault · <a href="mailto:support@keepsub.com">support@keepsub.com</a></footer>
+  </div>
+</body>
+</html>

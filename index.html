@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SubVault — Offline Subscription Tracker & Bill Reminder for iOS</title>
+  <meta name="description" content="Track subscriptions, detect hidden recurring bills, and get renewal alerts with zero bank login. 100% on-device iOS app.">
+  <style>
+    :root {
+      --bg: #0a0f14; --surface: #121a23; --border: #202d3b;
+      --text: #f1f5f9; --muted: #94a3b8; --accent: #10b981; --accent-soft: rgba(16, 185, 129, 0.14);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7fafc; --surface: #ffffff; --border: #e2e8f0;
+        --text: #0f172a; --muted: #475569; --accent: #059669; --accent-soft: rgba(5, 150, 105, 0.1);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--border); gap: 16px; flex-wrap: wrap; }
+    .brand { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 18px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 56px 0 40px; }
+    .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 16px; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 660px; margin-bottom: 28px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 22px; border-radius: 12px; font-weight: 600; text-decoration: none; font-size: 0.96rem; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); background: var(--surface); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .section { margin-top: 48px; }
+    .section h2 { font-size: 1.35rem; margin-bottom: 14px; letter-spacing: -0.02em; }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.88rem; color: var(--muted); }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Sub<span>Vault</span></div>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="badge">Zero Bank Login · 100% On-Device · iOS 17+</span>
+        <h1>Catch hidden subscriptions without sharing bank passwords.</h1>
+        <p class="lead">
+          Import bank CSV/PDF statements or billing screenshots locally on your iPhone, see your true annual spend across currencies, and get reminded before renewals hit.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./support.html">Get Support</a>
+          <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>Offline CSV &amp; OCR Import</h2>
+          <p>Parse bank statements and billing screenshots directly on your device—works with any bank or card worldwide.</p>
+        </div>
+        <div class="card">
+          <h2>7 / 3 / 1-Day Renewal Alerts</h2>
+          <p>Automatic local notifications before recurring charges and 24-hour alerts before trials convert to paid plans.</p>
+        </div>
+        <div class="card">
+          <h2>Multi-Currency Totals</h2>
+          <p>Track subscriptions in USD, JPY, CNY, EUR, GBP, and more, automatically converted to your base currency offline.</p>
+        </div>
+        <div class="card">
+          <h2>Direct Cancel Directory</h2>
+          <p>Official cancellation links and concise 3-step guides for 25+ popular AI, streaming, and cloud services.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Simple, Fair Pricing</h2>
+        <p class="lead" style="margin-bottom:0;">
+          Track up to 5 active subscriptions with reminders, widgets, and the cancel directory. Unlock unlimited subscriptions, CSV/PDF &amp; OCR import, analytics, and CSV export with SubVault Pro ($14.99 one-time Lifetime or $9.99/year).
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 SubVault · Support: <a href="mailto:support@keepsub.com">support@keepsub.com</a></span>
+      <span><a href="./privacy.html">Privacy</a> · <a href="./support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
